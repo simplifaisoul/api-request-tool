@@ -1,0 +1,23 @@
+{
+  "name": "api-request-tool",
+  "version": "1.0.0",
+  "description": "A modern web-based API request testing tool",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o",
+    "dev": "npx http-server -p 8080 -o"
+  },
+  "keywords": [
+    "api",
+    "rest",
+    "http",
+    "request",
+    "testing",
+    "tool"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
